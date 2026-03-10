@@ -1,0 +1,5 @@
+name: ExampleMixin
+description: An example PaperMixin
+author: houdert6
+mixins: example.mixins.json
+link: https://github.com/houdert6/examplemixin
